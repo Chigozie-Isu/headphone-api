@@ -1,6 +1,6 @@
 **Headphones Product API**
 
-A simple REST API built using Node.js and Express.js for managing headphone products using in-memory storage.
+A CRUD API built using Node.js and Express.js for managing headphone products using in-memory storage.
 
 **Features**
 
